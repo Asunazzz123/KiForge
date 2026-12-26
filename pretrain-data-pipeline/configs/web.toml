@@ -1,0 +1,50 @@
+[run]
+output = "runs/web"
+seed = 336
+max_documents = 10
+user_agent = "pretrain-data-pipeline/0.1 (+educational; respect robots.txt)"
+
+[[sources]]
+type = "urls"
+path = "../examples/urls.txt"
+
+[fetch]
+timeout = 20.0
+delay_per_host = 1.0
+max_redirects = 5
+respect_robots = true
+verify_tls = true
+
+[filter]
+languages = ["en"]
+language_threshold = 0.4
+min_words = 40
+max_words = 100000
+min_quality_score = 0.4
+mask_pii = true
+max_line_repetition = 0.3
+
+[dedup]
+exact_documents = true
+exact_lines = true
+num_hashes = 128
+num_bands = 16
+ngram_size = 5
+jaccard_threshold = 0.8
+
+[split]
+train = 0.6
+validation = 0.2
+test = 0.2
+
+[packing]
+tokenizer = "bytes"
+tokenizer_revision = "main"
+sequence_length = 256
+dtype = "uint16"
+add_eos = true
+
+[evaluation]
+sample_size = 5
+holdout_files = []
+contamination_ngram = 13

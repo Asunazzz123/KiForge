@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+runs/
+.env
+.DS_Store
+# Local source transcriptions for these editions
+book_pipeline/verified/*.json
+book_pipeline/stein_checked.json
+tools/acp/node_modules/
+docs/reference
+*.zip
+
+

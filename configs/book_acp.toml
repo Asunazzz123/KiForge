@@ -1,0 +1,21 @@
+mode = "visual"
+provider = "codex"
+model = "default"
+workers = 1
+rpm = 20
+retries = 0
+
+[routes]
+layout = "codex"
+reader_a = "codex"
+reader_b = "claude"
+arbiter = "antigravity"
+semantic = "claude"
+
+[acp.codex]
+timeout = 180
+[acp.claude]
+timeout = 180
+[acp.antigravity]
+timeout = 180
+[prices]

@@ -1,0 +1,15 @@
+mode = "visual"
+base_url = "https://api.deepseek.com"
+workers = 1
+rpm = 30
+retries = 1
+
+# Same-model fallback for testing. Configure distinct vision models on your gateway.
+[models]
+layout = "deepseek-flash"
+reader_a = "deepseek-flash"
+reader_b = "deepseek-flash"
+arbiter = "deepseek-flash"
+semantic = "deepseek-flash"
+
+[prices]

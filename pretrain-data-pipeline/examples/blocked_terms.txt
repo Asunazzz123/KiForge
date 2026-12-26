@@ -1,0 +1,2 @@
+# Demonstration blocklist. Real projects need language-aware policy and review.
+blocked-demo-phrase

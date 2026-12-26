@@ -1,0 +1,3 @@
+# Public pages used for an optional live smoke test. Review robots/ToS before expanding.
+https://cs336.stanford.edu/
+https://commoncrawl.org/get-started

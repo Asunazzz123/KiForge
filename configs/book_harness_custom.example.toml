@@ -1,0 +1,19 @@
+# Copy to book_harness_custom.toml and replace the endpoint.
+# The API key is read from the environment variable named by key_env.
+base_url = "https://your-endpoint.example/v1"
+key_env = "DEEPSEEK_API_KEY"
+# Default model for all stages; [models] entries override this value.
+model = "deepseek-flash"
+workers = 3
+rpm = 30
+retries = 2
+
+[models]
+text = "deepseek-flash"
+structure = "deepseek-flash"
+vision = "deepseek-flash"
+comparison = "deepseek-flash"
+judge = "deepseek-v4-pro"
+
+[prices]
+# Optional prices per million tokens.

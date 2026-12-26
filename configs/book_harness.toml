@@ -1,0 +1,17 @@
+base_url = "https://api.deepseek.com"
+# Default model for all stages; [models] entries override this value.
+model = "deepseek-flash"
+workers = 3
+rpm = 30
+retries = 2
+
+[models]
+text = "deepseek-flash"
+structure = "deepseek-flash"
+vision = "deepseek-flash"
+comparison = "deepseek-flash"
+judge = "deepseek-v4-pro"
+
+# Optional input/output unit prices per million tokens, in the same currency.
+[prices]
+# "deepseek-flash" = { input = 0.0, output = 0.0 }

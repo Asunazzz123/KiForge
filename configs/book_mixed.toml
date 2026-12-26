@@ -1,0 +1,19 @@
+mode = "visual"
+provider = "openai"
+base_url = "https://api.deepseek.com"
+model = "deepseek-flash"
+workers = 1
+rpm = 20
+retries = 0
+
+[routes]
+reader_a = "codex"
+reader_b = "claude"
+arbiter = "antigravity"
+
+[models]
+reader_a = "default"
+reader_b = "default"
+arbiter = "default"
+
+[prices]

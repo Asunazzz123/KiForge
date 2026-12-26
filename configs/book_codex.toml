@@ -1,0 +1,10 @@
+mode = "visual"
+provider = "codex"
+model = "default"
+workers = 1
+rpm = 10
+retries = 0
+
+[acp.codex]
+timeout = 240
+[prices]
